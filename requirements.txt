@@ -1,0 +1,9 @@
+langchain
+langchain-community
+dashscope>=1.14.0
+opencv-python
+python-dotenv
+Pillow
+requests
+pyshp
+scikit-image

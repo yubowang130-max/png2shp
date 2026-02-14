@@ -1,0 +1,11 @@
+{
+  "ok": false,
+  "input_png": "E:\\Projects\\image-edit\\data\\001.jpg",
+  "output_dir": "E:\\Projects\\image-edit\\output\\test_skill",
+  "actual_output_subdir": "E:\\Projects\\image-edit\\output\\test_skill\\001",
+  "shp_path": null,
+  "geojson_path": null,
+  "binary_path": null,
+  "run_config": "E:\\Projects\\image-edit\\output\\test_skill\\run_config.json",
+  "elapsed_sec": 2.106
+}

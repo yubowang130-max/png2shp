@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "input_png": "E:\\Projects\\image-edit\\data\\地球化学\\01-原始数据\\t01_0033 - 副本.jpg",
+  "output_dir": "E:\\Projects\\image-edit\\output\\test_skill_py_call",
+  "actual_output_subdir": "E:\\Projects\\image-edit\\output\\test_skill_py_call\\t01_0033 - 副本",
+  "shp_path": "E:\\Projects\\image-edit\\output\\test_skill_py_call\\t01_0033 - 副本\\gis\\t01_0033 - 副本_raw.shp",
+  "geojson_path": "E:\\Projects\\image-edit\\output\\test_skill_py_call\\t01_0033 - 副本\\gis\\t01_0033 - 副本_raw.geojson",
+  "binary_path": "E:\\Projects\\image-edit\\output\\test_skill_py_call\\t01_0033 - 副本\\images\\t01_0033 - 副本_step2.png",
+  "run_config": "E:\\Projects\\image-edit\\output\\test_skill_py_call\\run_config.json",
+  "elapsed_sec": 89.844
+}
